@@ -2,6 +2,8 @@
 
 [Live demo](https://brauliomendez.com/busescoruna/)
 
+![Live demo screenshot](busescoruna.png)
+
 ## How to use
 ```
 cd backend
