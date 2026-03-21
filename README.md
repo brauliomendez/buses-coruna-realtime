@@ -1,7 +1,5 @@
 # A Coruña (Galicia, Spain) city buses in real time
 
-[Live demo](https://brauliomendez.com/busescoruna/)
-
 ![Live demo screenshot](busescoruna.png)
 
 ## How to use
